@@ -1,0 +1,19 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 320px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+}
+
+.invalid {
+  border-color: red;
+}
+
+.error {
+  color: red;
+}
